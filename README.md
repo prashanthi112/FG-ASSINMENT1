@@ -1,4 +1,5 @@
 # assignment_1
+Live Link : https://mayuri-vaddempudi.github.io/FG-Assignment_1/
 <b>Description</b>
 
 “FG-Assignment_1” is a static web project showcasing a recipes site. The homepage features sections such as Trending Recipes, Simple Recipes, and Our Services, along with navigation links like Home, Recipes, About Us, and Contact Me. It also includes images, headers, and placeholder text (“Lorem Ipsum”) to illustrate layout/content structure. 
